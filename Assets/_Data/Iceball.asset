@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 422d8d8f4f3b34a488b991d996ff8efb, type: 3}
+  m_Name: Iceball
+  m_EditorClassIdentifier: 
+  abilityName: Iceball
+  icon: {fileID: 0}
+  cooldown: 1
+  manaCost: 10
+  damage: 30
+  range: 30
+  effectPrefab: {fileID: 4131743207044803109, guid: 4117e9b0f6ba6324db2be72f09ffc1eb,
+    type: 3}
+  castSound: {fileID: 0}

@@ -1,0 +1,30 @@
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "NewAbility", menuName = "Abilities/Ability Data")]
+public class AbilityData : ScriptableObject
+{
+    [Header("Basic Info")]
+    public string abilityName = "New Ability";
+    public Sprite icon;
+
+    [Header("Stats")]
+    [Min(0f)] public float cooldown = 3f;
+    [Min(0f)] public float manaCost = 10f;
+    [Min(0f)] public float damage = 20f;
+    [Min(0.1f)] public float range = 10f;
+
+    [Header("Visual And Audio")]
+    public GameObject effectPrefab;
+    public AudioClip castSound;
+
+    private void OnValidate()
+    {
+        if (string.IsNullOrWhiteSpace(abilityName))
+            abilityName = name;
+
+        cooldown = Mathf.Max(0f, cooldown);
+        manaCost = Mathf.Max(0f, manaCost);
+        damage = Mathf.Max(0f, damage);
+        range = Mathf.Max(0.1f, range);
+    }
+}
